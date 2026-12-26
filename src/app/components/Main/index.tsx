@@ -1,5 +1,4 @@
 import { TranslateLang } from "../TranslateLang";
-import { Email } from "../icons/Email";
 import { Github } from "../icons/Github";
 import { Linkedin } from "../icons/Linkedin";
 
@@ -44,12 +43,6 @@ export function Main() {
               <a href="https://github.com/Maxwell-Santos" target="_blank">
                 <Github />
                 <span>GitHub</span>
-              </a>
-            </li>
-            <li className="contact-item">
-              <a href="mailto:usuario@example.com" target="_blank">
-                <Email />
-                <span>Email</span>
               </a>
             </li>
           </ul>
